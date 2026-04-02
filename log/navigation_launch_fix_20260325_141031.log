@@ -1,0 +1,115 @@
+[INFO] [launch]: All log files can be found below /home/ayu/.ros/log/2026-03-25-14-10-31-569133-ayush-56931
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller_server-1]: process started with pid [56949]
+[INFO] [planner_server-2]: process started with pid [56951]
+[INFO] [behavior_server-3]: process started with pid [56953]
+[INFO] [bt_navigator-4]: process started with pid [56955]
+[INFO] [waypoint_follower-5]: process started with pid [56957]
+[INFO] [lifecycle_manager-6]: process started with pid [56959]
+[behavior_server-3] [INFO] [1774428031.910578717] [behavior_server]: 
+[behavior_server-3] 	behavior_server lifecycle node launched. 
+[behavior_server-3] 	Waiting on external lifecycle transitions to activate
+[behavior_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-6] [INFO] [1774428031.947365340] [lifecycle_manager_navigation]: Creating
+[lifecycle_manager-6] [INFO] [1774428031.965817234] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[planner_server-2] [INFO] [1774428031.976048484] [planner_server]: 
+[planner_server-2] 	planner_server lifecycle node launched. 
+[planner_server-2] 	Waiting on external lifecycle transitions to activate
+[planner_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-5] [INFO] [1774428031.978691435] [waypoint_follower]: 
+[waypoint_follower-5] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-5] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-5] [INFO] [1774428031.979754055] [waypoint_follower]: Creating
+[planner_server-2] [INFO] [1774428031.979957240] [planner_server]: Creating
+[controller_server-1] [INFO] [1774428031.990472812] [controller_server]: 
+[controller_server-1] 	controller_server lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1774428031.996809351] [controller_server]: Creating controller server
+[bt_navigator-4] [INFO] [1774428032.011127684] [bt_navigator]: 
+[bt_navigator-4] 	bt_navigator lifecycle node launched. 
+[bt_navigator-4] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-4] [INFO] [1774428032.011412025] [bt_navigator]: Creating
+[planner_server-2] [INFO] [1774428032.028202727] [global_costmap.global_costmap]: 
+[planner_server-2] 	global_costmap lifecycle node launched. 
+[planner_server-2] 	Waiting on external lifecycle transitions to activate
+[planner_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-2] [INFO] [1774428032.029232506] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-1] [INFO] [1774428032.037597191] [local_costmap.local_costmap]: 
+[controller_server-1] 	local_costmap lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1774428032.038114459] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-6] [INFO] [1774428032.958667091] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-6] [INFO] [1774428032.958738630] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-1] [INFO] [1774428032.959028757] [controller_server]: Configuring controller interface
+[controller_server-1] [INFO] [1774428032.959186865] [controller_server]: getting goal checker plugins..
+[controller_server-1] [INFO] [1774428032.959279228] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-1] [INFO] [1774428032.959314888] [local_costmap.local_costmap]: Configuring
+[controller_server-1] [INFO] [1774428032.966772158] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[controller_server-1] [INFO] [1774428032.970197950] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-1] [INFO] [1774428032.979482802] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[controller_server-1] [INFO] [1774428032.979524713] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-1] [INFO] [1774428032.980697702] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-1] [INFO] [1774428032.991324149] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-1] [INFO] [1774428032.992281678] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-1] [INFO] [1774428032.992710521] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-1] [INFO] [1774428032.994169127] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[controller_server-1] [INFO] [1774428032.994674237] [controller_server]: Setting transform_tolerance to 0.200000
+[controller_server-1] [INFO] [1774428033.004993409] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[controller_server-1] [INFO] [1774428033.005403850] [controller_server]: Critic plugin initialized
+[controller_server-1] [INFO] [1774428033.005508513] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[controller_server-1] [INFO] [1774428033.005737785] [controller_server]: Critic plugin initialized
+[controller_server-1] [INFO] [1774428033.005803505] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[controller_server-1] [INFO] [1774428033.005897710] [controller_server]: Critic plugin initialized
+[controller_server-1] [INFO] [1774428033.005955964] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[controller_server-1] [INFO] [1774428033.006325980] [controller_server]: Critic plugin initialized
+[controller_server-1] [INFO] [1774428033.006437502] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[controller_server-1] [INFO] [1774428033.006894753] [controller_server]: Critic plugin initialized
+[controller_server-1] [INFO] [1774428033.007173511] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[controller_server-1] [INFO] [1774428033.007624278] [controller_server]: Critic plugin initialized
+[controller_server-1] [INFO] [1774428033.007862634] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[controller_server-1] [INFO] [1774428033.008121805] [controller_server]: Critic plugin initialized
+[controller_server-1] [INFO] [1774428033.008151590] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-6] [INFO] [1774428033.015745528] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-2] [INFO] [1774428033.016023543] [planner_server]: Configuring
+[planner_server-2] [INFO] [1774428033.016071171] [global_costmap.global_costmap]: Configuring
+[planner_server-2] [INFO] [1774428033.022625539] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-2] [INFO] [1774428033.026250513] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with volatile durability
+[planner_server-2] [INFO] [1774428033.028446333] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-2] [INFO] [1774428033.028485454] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-2] [INFO] [1774428033.029424827] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-2] [INFO] [1774428033.035107640] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-2] [INFO] [1774428033.035158597] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-2] [INFO] [1774428033.035781513] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-2] [INFO] [1774428033.047553873] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[planner_server-2] [INFO] [1774428033.047598959] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-2] [INFO] [1774428033.048160118] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-6] [INFO] [1774428033.059054089] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-3] [INFO] [1774428033.059279903] [behavior_server]: Configuring
+[behavior_server-3] [INFO] [1774428033.068021878] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-3] [INFO] [1774428033.069169388] [behavior_server]: Configuring spin
+[behavior_server-3] [INFO] [1774428033.073698296] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[behavior_server-3] [INFO] [1774428033.074617467] [behavior_server]: Configuring backup
+[behavior_server-3] [INFO] [1774428033.077999963] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-3] [INFO] [1774428033.078816263] [behavior_server]: Configuring wait
+[lifecycle_manager-6] [INFO] [1774428033.082743108] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-4] [INFO] [1774428033.083119856] [bt_navigator]: Configuring
+[lifecycle_manager-6] [INFO] [1774428033.143771349] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-5] [INFO] [1774428033.144089246] [waypoint_follower]: Configuring
+[waypoint_follower-5] [INFO] [1774428033.157397066] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[waypoint_follower-5] [INFO] [1774428033.157859897] [waypoint_follower]: Waypoint pause duration is set to zero, disabling task executor plugin.
+[lifecycle_manager-6] [INFO] [1774428033.158326445] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-1] [INFO] [1774428033.158450432] [controller_server]: Activating
+[controller_server-1] [INFO] [1774428033.158489924] [local_costmap.local_costmap]: Activating
+[controller_server-1] [INFO] [1774428033.158501811] [local_costmap.local_costmap]: Checking transform
+[controller_server-1] [INFO] [1774428033.158625677] [local_costmap.local_costmap]: start
+[controller_server-1] [INFO] [1774428033.359695480] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-6] [INFO] [1774428033.464624533] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-6] [INFO] [1774428033.464716956] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-2] [INFO] [1774428033.465146999] [planner_server]: Activating
+[planner_server-2] [INFO] [1774428033.465206272] [global_costmap.global_costmap]: Activating
+[planner_server-2] [INFO] [1774428033.465222477] [global_costmap.global_costmap]: Checking transform
+[planner_server-2] [INFO] [1774428033.465411173] [global_costmap.global_costmap]: start

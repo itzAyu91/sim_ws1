@@ -1,0 +1,4 @@
+Invoking command in '/home/ayu/sim_ws1/build/articubot_one': /usr/bin/cmake --build /home/ayu/sim_ws1/build/articubot_one -- -j8 -l8
+Invoked command in '/home/ayu/sim_ws1/build/articubot_one' returned '0': /usr/bin/cmake --build /home/ayu/sim_ws1/build/articubot_one -- -j8 -l8
+Invoking command in '/home/ayu/sim_ws1/build/articubot_one': /usr/bin/cmake --install /home/ayu/sim_ws1/build/articubot_one
+Invoked command in '/home/ayu/sim_ws1/build/articubot_one' returned '0': /usr/bin/cmake --install /home/ayu/sim_ws1/build/articubot_one

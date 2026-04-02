@@ -1,0 +1,1 @@
+/home/ayu/sim_ws1/articubot_one_custom/launch/rsp.launch.py
